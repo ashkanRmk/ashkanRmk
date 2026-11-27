@@ -2,15 +2,6 @@
 
 ### Hi there
 
- <strong>
-  🔭  My Professional skills
-  </strong>
-
-<p align="center"> 
- 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,js,react,docker,postgres&theme=dark)](https://ashkanam.ir)
-  
-</p>
 
 🌱 I am always trying to look at things differently and come up with new ideas. 
 A former**Gymnastic National Champion** and now a detail-oriented **Software engineer**, with proficiency especially on the **back-end** web development, but having some experience on developing client-side too :) If you want to know more about me, visit my [linkedin](https://www.linkedin.com/in/ashkanrmk/).
@@ -31,7 +22,7 @@ A former**Gymnastic National Champion** and now a detail-oriented **Software eng
     <img src="svg/social/instagram.svg" alt="instagram" style="vertical-align:top; margin:6px 4px">
   </a>  
     
-   <a href="https://ashkanam.ir/blog/" target="_blank">
+   <a href="https://rahmani.dev/blog/" target="_blank">
     <img src="svg/blogs/wordpress.svg" alt="wordpress" style="vertical-align:top; margin:6px 4px">
   </a>   
   
